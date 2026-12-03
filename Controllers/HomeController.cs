@@ -1,8 +1,8 @@
 using Microsoft.AspNetCore.Mvc;
-using Portfolio.Models;
+using MVCProject.Models;
 using System.Diagnostics;
 
-namespace Portfolio.Controllers
+namespace MVCProject.Controllers
 {
     public class HomeController : Controller
     {
