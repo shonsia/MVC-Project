@@ -1,4 +1,4 @@
-using Microsoft.AspNetCore.Mvc;
+﻿using Microsoft.AspNetCore.Mvc;
 using MVCProject.Models;
 using System.Diagnostics;
 
@@ -16,6 +16,16 @@ namespace MVCProject.Controllers
         public IActionResult Index()
         {
             return View();
+        }
+
+        public IActionResult Shaun()
+        {
+            return View();
+        }
+
+        public IActionResult Mariel()
+        {
+            return LocalRedirect(Url.Content("~/portfolios/mariel/index.html"));
         }
 
         public IActionResult Profile()

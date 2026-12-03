@@ -1,15 +1,12 @@
 ﻿@{
-    ViewData["Title"] = "Welcome";
+    ViewData["Title"] = "Portfolios";
 }
 
-<div class="WelcomeCard">
-    <h1>Welcome!</h1>
-
-    <div class = "WelcomeLinks">
-        <a asp-controller="Home" asp-action="Profile">Profile</a>
-        <a asp-controller="Home" asp-action="Portfolio">Portfolio</a>
+<div class="container py-4">
+    <h1>Portfolios</h1>
+    <div class="list-group">
+        <a class="list-group-item list-group-item-action" asp-action="Profile">Anne Tricia R. Perez</a>
+        <a class="list-group-item list-group-item-action" asp-action="Mariel">Mariel Sofia B. Inocentes</a>
+        <a class="list-group-item list-group-item-action" asp-action="Shaun">Shaun Sia</a>
     </div>
-
-
 </div>
-    
